@@ -7,7 +7,7 @@
 ---
 
 ### 🧑‍💻 About Me
-Im a 2nd Year CS student
+Im a 2nd Year CS student with a drive to learn new things about programming 
 
 I Love to design and build UIs
 
@@ -15,7 +15,7 @@ I'm a Heavy gamer, loves to play many games but my all time favorite is Dota 2
 
 Comfortable with Frontend but can do Backend too
 
-Interested in GameDev
+Interested in GameDev, AI
 
 My main programming language as of now is Python, but I'm eager 
 to learn other languages to enhance my skills
