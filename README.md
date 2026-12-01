@@ -7,7 +7,7 @@
 ---
 
 ### 🧑‍💻 About Me
-Im a 2nd Year CS student with a drive to learn new things about programming 
+I'm a 2nd Year CS student with a drive to learn new things about programming 
 
 I Love to design and build UIs
 
