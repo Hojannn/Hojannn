@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm [Eryck Jouhann] 👾</h1>
+<h1 align="center">Hi, I'm Eryck Jouhann 👾</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&center=true&vCenter=true&width=600&lines=CS+2nd+Year+Student;Frontend+Dev+%7C+Aspiring+Game+Dev;Loading+next+level..." />
